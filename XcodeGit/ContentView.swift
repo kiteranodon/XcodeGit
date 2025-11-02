@@ -18,6 +18,7 @@ struct ContentView: View {
             Text("2回目のコミット")
             Text("三度現るコミット")
             Text("四度目は必然")
+            Text("五カ年計画")
         }
         .padding()
     }
